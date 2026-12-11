@@ -3,7 +3,8 @@
 
 Writes one line to /output/entry.txt: the Moon, after four billion years
 of pulling Earth's tides, reviewing the planet that landed on its face
-once and never came back.
+once and never came back. Revised after a local run: the grievance
+stays in review voice — service rendered, customer vanished.
 """
 
 import os
